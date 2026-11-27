@@ -1600,7 +1600,8 @@ a:focus-visible, button:focus-visible {
    Interactive Plotly frame
    --------------------------------------------------------- */
 
-#landscape-frame {
+#landscape-frame,
+.landscape-frame {
   display: block;
 
   width: 100%;
@@ -1621,7 +1622,8 @@ a:focus-visible, button:focus-visible {
 
 @media (max-width: 900px) {
 
-  #landscape-frame {
+  #landscape-frame,
+  .landscape-frame {
     height: 620px;
   }
 
@@ -1643,7 +1645,8 @@ a:focus-visible, button:focus-visible {
     padding: 0.5rem 0.8rem;
   }
 
-  #landscape-frame {
+  #landscape-frame,
+  .landscape-frame {
     height: 520px;
   }
 
@@ -1662,7 +1665,8 @@ a:focus-visible, button:focus-visible {
     text-align: center;
   }
 
-  #landscape-frame {
+  #landscape-frame,
+  .landscape-frame {
     height: 460px;
   }
 
